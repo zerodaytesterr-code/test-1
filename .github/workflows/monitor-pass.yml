@@ -1,0 +1,11 @@
+name: Monitor Pass Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  pass:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Force success
+        run: echo "ok"
